@@ -1,0 +1,103 @@
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 60px;
+}
+h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 40px; 
+}
+.header {
+    display: flex;
+    justify-content: center;
+}
+.container {
+    display: flex;
+}
+.item {
+    height: 90vh;
+    background-size: cover;
+    background-position: center;
+    font-family: 'Dancing Script', cursive;
+    flex: 1;
+    margin: 5px;
+    position: relative;
+  
+}
+body {
+    background-color: #F5E8C7;
+}
+h4 {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    background-color: white;
+    color: black;
+    font-size: 0px;
+}
+.par {
+    position: absolute;
+    top: 100px;
+    left: 20px;
+    background-color: white;
+    color: black;
+    font-size: 0px;
+}
+.name {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    background-color: white;
+    color: black;
+    font-size: 0px;
+}
+.selected {
+    flex: 4;
+}
+
+.selected h4 {
+    font-size: 40px;
+    transition: all 1s ease;
+}
+.selected .par {
+    font-size: 20px;
+    transition: all 1s ease;
+}
+.selected .name {
+    font-size: 35px;
+    transition: all 1s ease;
+}
+
+label {
+    font-size: 30px;
+    font-family: 'Dancing Script', cursive;
+}
+.text-input {
+    background-color: #F5E8C7;
+    border: none;
+    padding: 12px 20px;
+    font-family: 'Dancing Script', cursive;
+}
+.btn {
+    font-family: 'Dancing Script', cursive;
+    font-size: 30px;
+    background-color: #008170;
+    flex: 1;
+}
+.one {
+    background-image: url(photo-1518378188025-22bd89516ee2.avif);
+}
+.two {
+    background-image: url(photo-1534351450181-ea9f78427fe8.avif);
+}
+.three {
+    background-image: url(photo-1552053831-71594a27632d.avif);
+}
+.four {
+    background-image: url(photo-1560743641-3914f2c45636.avif);
+}
+.five {
+    background-image: url(photo-1568572933382-74d440642117.avif);
+}
+.six {
+    background-image: url(photo-1625316708582-7c38734be31d.avif);
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="header">
+    <h1>Dog shelter is finally open!</h1>
+</div>
+
+<div class="container">
+    <div class="one item selected">
+        <h4>One</h4>
+        <p class="par">Labradoodle</p>
+        <p class="name">Nala</p>
+    </div>
+    <div class="two item">
+        <h4>Two</h4>
+        <p class="par">Shepherd</p>
+        <p class="name">Black</p>
+    </div>
+    <div class="three item">
+        <h4>Three</h4>
+        <p class="par">Labrador</p>
+        <p class="name">Cooper</p>
+    </div>
+    <div class="four item">
+        <h4>Four</h4>
+        <p class="par">Corgi & Terrier</p>
+        <p class="name">Pretzel & Bagel</p>
+    </div>
+    <div class="five item">
+        <h4>Five</h4>
+        <p class="par">Haski</p>
+        <p class="name">Mars</p>
+    </div>
+    <div class="six item">
+        <h4>Six</h4>
+        <p class="par">Terrier</p>
+        <p class="name">Smoky</p>
+    </div>
+
+</div>
+
+
+<div class="header">
+    <h3> If you are ready for an adoption send us a message!</h3>
+</div>
+
+<form
+  action="https://formspree.io/f/xzblllpj"
+  method="POST"
+>
+<input type="hidden" name="_language" value="ru"/>
+  <div class="header">
+<label>
+    Your email:
+    <input class="text-input" type="email" name="email" required = "" placeholder="Your email...">
+  </label>
+</div>
+<div class="header">
+  <label>
+    Your message:
+    <textarea class="text-input" name="message" placeholder="Type here..." required = ""></textarea>
+  </label>
+</div>
+<div class="header">
+  <button class="btn" type="submit">Send</button>
+</form>
+</div>
+  <script src="index.js"></script>  
+</body>
+</html>
